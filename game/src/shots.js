@@ -9,7 +9,7 @@ import { stepWorld, runFor } from './world.js';
 
 const START_SECONDS = 4;
 const FARM_SECONDS = 8;
-const KITCHEN_TARGET_M = 1150;
+const KITCHEN_TARGET_M = 1210;
 const KITCHEN_WAIT_SECONDS = 90;
 const END_LIMIT_SECONDS = 600;
 
